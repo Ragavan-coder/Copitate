@@ -1,0 +1,5 @@
+2026-12-29 10:22:36,718 - INFO - Student application started
+2026-12-29 10:22:36,718 - DEBUG - Loading student details
+2026-12-29 10:22:36,719 - WARNING - Student mark is missing
+2026-12-29 10:22:36,719 - ERROR - Database connection failed
+2026-12-29 10:22:36,719 - CRITICAL - Student application crashed
